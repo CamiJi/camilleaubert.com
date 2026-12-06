@@ -14,7 +14,10 @@ export async function getStaticPaths() {
 const { post } = Astro.props;
 const { Content } = await render(post);
 
-const ogImage = `${site.url}/writing/${slugOf(post.id)}/og.png`;
+const slug = slugOf(post.id);
+const postUrl = `${site.url}/writing/${slug}/`;
+
+const ogImage = `${site.url}/writing/${slug}/og.png`;
 
 const postLang = post.data.lang ?? 'en';
 const isFr = postLang === 'fr';
@@ -48,6 +51,30 @@ const readingTime = `${Math.max(1, Math.round(post.body.split(/\s+/).length / 20
 
 // Source publique du fichier (repo public → triple lien blog ↔ LinkedIn ↔ GitHub)
 const githubSourceUrl = `https://github.com/CamiJi/camilleaubert.com/blob/main/src/content/writing/${post.id}.md`;
+
+// Données structurées BlogPosting : c'est ce que Google lit pour rattacher
+// l'article à une personne, afficher une date, et citer la page dans les
+// AI Overviews. `author` pointe sur le @id Person du Layout (une seule entité).
+const coverImage = post.body.match(/!\[[^\]]*\]\(([^)]+)\)/)?.[1];
+const articleJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BlogPosting',
+  '@id': `${postUrl}#article`,
+  headline: post.data.title,
+  description: post.data.excerpt,
+  inLanguage: isFr ? 'fr-FR' : 'en',
+  datePublished,
+  dateModified,
+  author: { '@id': `${site.url}/#person` },
+  publisher: { '@id': `${site.url}/#person` },
+  isAccessibleForFree: true,
+  url: postUrl,
+  mainEntityOfPage: { '@type': 'WebPage', '@id': postUrl },
+  image: [
+    `${postUrl}og.png`,
+    ...(coverImage ? [`${site.url}${coverImage}`] : []),
+  ],
+};
 ---
 
 <Layout
@@ -59,6 +86,10 @@ const githubSourceUrl = `https://github.com/CamiJi/camilleaubert.com/blob/main/s
   datePublished={datePublished}
   dateModified={dateModified}
 >
+  <Fragment slot="head">
+    <script is:inline type="application/ld+json" set:html={JSON.stringify(articleJsonLd)} />
+  </Fragment>
+
   <article class="section-container max-w-3xl mx-auto pt-12 md:pt-20 pb-24">
     <div class="flex items-center justify-between gap-4">
       <a href="/writing/" class="text-subtext hover:text-accent transition-colors font-body text-sm flex items-center gap-1.5">
