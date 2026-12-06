@@ -4,6 +4,7 @@ import { getCollection } from 'astro:content';
 import nowData from '../data/now.json';
 import GithubActivity from './github-activity.astro';
 import profile from '../data/profile.json';
+import { slugOf } from '../data/posts';
 
 const { eyebrow, heading, bullets } = nowData;
 
@@ -59,7 +60,7 @@ const fmtDate = (d: Date) =>
     <div class="space-y-4">
       {posts.map((post) => (
         <a
-          href={`/writing/${post.id}/`}
+          href={`/writing/${slugOf(post.id)}/`}
           class="group block bg-accent/5 border border-accent/10 rounded-2xl p-5 md:p-6 hover:border-accent/40 hover:bg-accent/10 transition-all"
         >
           <div class="flex items-center gap-3 mb-3">

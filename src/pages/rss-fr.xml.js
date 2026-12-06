@@ -1,5 +1,6 @@
 import rss from '@astrojs/rss';
 import { getCollection } from 'astro:content';
+import { slugOf } from '../data/posts';
 
 const posts = (await getCollection('writing', ({ data }) => !data.draft && (data.lang ?? 'en') === 'fr'))
   .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
@@ -14,7 +15,7 @@ export function GET(context) {
       title: post.data.title,
       description: post.data.excerpt,
       pubDate: post.data.date,
-      link: `/writing/${post.id}/`,
+      link: `/writing/${slugOf(post.id)}/`,
     })),
     customData: '<language>fr-fr</language>',
   });

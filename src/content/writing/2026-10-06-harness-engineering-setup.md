@@ -57,7 +57,7 @@ Everything is containerized, on my machine and on servers. Same image, same serv
 
 ### Worktrees: hierarchical multithreading
 
-One worktree per task, one agent per worktree, in parallel. The move from single-task to multi-threaded — see [my article on the subject](/writing/2026-09-17-from-single-task-to-hierarchical-multithreading/).
+One worktree per task, one agent per worktree, in parallel. The move from single-task to multi-threaded — see [my article on the subject](/writing/from-single-task-to-hierarchical-multithreading/).
 
 ### MCP: the agent plugged into my world
 

@@ -15,7 +15,7 @@ Mathieu is an old friend from kindergarten — I've known him forever. I wanted 
 
 From day one, he published his first update himself, with Copilot's help. That moment is the whole point of this article.
 
-I wrote about the deployment loop behind this very site in [This website deploys itself](/writing/2026-09-12-this-website-deploys-itself/). This is the sequel, with a real case to prove it works outside my own setup.
+I wrote about the deployment loop behind this very site in [This website deploys itself](/writing/this-website-deploys-itself/). This is the sequel, with a real case to prove it works outside my own setup.
 
 ![The GitHub Copilot app: ask anything, agent mode, linked to the repo](/writing/copilot-is-the-new-wordpress/copilot.png)
 

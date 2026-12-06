@@ -4,16 +4,17 @@ import { getCollection, render } from 'astro:content';
 import Layout from '../../layouts/Layout.astro';
 import profile from '../../data/profile.json';
 import { site } from '../../data/site';
+import { slugOf } from '../../data/posts';
 
 export async function getStaticPaths() {
   const posts = await getCollection('writing', ({ data }) => !data.draft);
-  return posts.map((post) => ({ params: { slug: post.id }, props: { post } }));
+  return posts.map((post) => ({ params: { slug: slugOf(post.id) }, props: { post } }));
 }
 
 const { post } = Astro.props;
 const { Content } = await render(post);
 
-const ogImage = `${site.url}/writing/${post.id}/og.png`;
+const ogImage = `${site.url}/writing/${slugOf(post.id)}/og.png`;
 
 const postLang = post.data.lang ?? 'en';
 const isFr = postLang === 'fr';
@@ -30,13 +31,13 @@ if (post.data.translationOf) {
   if (twin) {
     alternate = {
       lang: twin.data.lang ?? 'en',
-      href: `${site.url}/writing/${twin.id}/`,
+      href: `${site.url}/writing/${slugOf(twin.id)}/`,
     };
   }
 }
 
 const alternates = [
-  { lang: postLang as 'en' | 'fr', href: `${site.url}/writing/${post.id}/` },
+  { lang: postLang as 'en' | 'fr', href: `${site.url}/writing/${slugOf(post.id)}/` },
   ...(alternate ? [alternate] : []),
 ];
 
@@ -71,7 +72,7 @@ const githubSourceUrl = `https://github.com/CamiJi/camilleaubert.com/blob/main/s
 
     {alternate && (
       <a
-        href={`/writing/${post.data.translationOf}/`}
+        href={`/writing/${slugOf(post.data.translationOf)}/`}
         hreflang={alternate.lang}
         class="mt-4 inline-flex items-center gap-2 rounded-full border border-accent/20 bg-accent/5 px-4 py-1.5 text-subtext font-body text-xs hover:text-maintext hover:border-accent/40 transition-all"
       >

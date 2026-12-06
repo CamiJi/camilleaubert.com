@@ -57,7 +57,7 @@ Tout est containerisé, sur mon poste comme sur serveur. Même image, mêmes ser
 
 ### Les worktrees : le multithreading hiérarchisé
 
-Un worktree par tâche, un agent par worktree, en parallèle. C'est le passage de monotâche à multi-fils — je vous renvoie à [mon article sur le sujet](/writing/2026-09-17-dev-multithreading-hierarchise/).
+Un worktree par tâche, un agent par worktree, en parallèle. C'est le passage de monotâche à multi-fils — je vous renvoie à [mon article sur le sujet](/writing/dev-multithreading-hierarchise/).
 
 ### Les MCP : l'agent branché sur mon univers
 

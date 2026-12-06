@@ -15,7 +15,7 @@ Mathieu, c'est un vieil ami de la maternelle, je le connais depuis toujours. Je 
 
 Dès le premier jour, il a publié sa première mise à jour lui-même, aidé par Copilot. Ce moment, c'est tout le propos de cet article.
 
-J'ai raconté la boucle de déploiement de ce même site dans [This website deploys itself](/writing/2026-09-12-this-website-deploys-itself/). Ceci en est la suite, avec un vrai cas pour prouver que ça marche hors de mon propre setup.
+J'ai raconté la boucle de déploiement de ce même site dans [This website deploys itself](/writing/this-website-deploys-itself/). Ceci en est la suite, avec un vrai cas pour prouver que ça marche hors de mon propre setup.
 
 ![L'app GitHub Copilot : une invite, le mode agent, relié au repo](/writing/copilot-is-the-new-wordpress/copilot.png)
 

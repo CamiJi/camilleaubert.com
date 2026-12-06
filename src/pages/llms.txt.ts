@@ -1,5 +1,6 @@
 import { getCollection } from 'astro:content';
 import { site } from '../data/site';
+import { slugOf } from '../data/posts';
 
 /**
  * llms.txt — index pour LLMs (convention llmstxt.org).
@@ -29,7 +30,7 @@ export async function GET() {
     '',
     ...posts.map((p) => {
       const lang = p.data.lang ?? 'en';
-      return `- [${p.data.title}](${site.url}/writing/${p.id}/): ${p.data.excerpt} [${lang}, ${fmtDate(p.data.date)}]`;
+      return `- [${p.data.title}](${site.url}/writing/${slugOf(p.id)}/): ${p.data.excerpt} [${lang}, ${fmtDate(p.data.date)}]`;
     }),
     '',
     '## Machine-readable identity',

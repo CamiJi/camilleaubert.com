@@ -1,6 +1,7 @@
 import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
 import sharp from 'sharp';
+import { slugOf } from '../../../data/posts';
 
 const W = 1200, H = 630;
 
@@ -37,7 +38,7 @@ function wrapTitle(title: string, maxLines = 3): string[] {
 
 export async function getStaticPaths() {
   const posts = await getCollection('writing', ({ data }) => !data.draft);
-  return posts.map((post) => ({ params: { slug: post.id }, props: { post } }));
+  return posts.map((post) => ({ params: { slug: slugOf(post.id) }, props: { post } }));
 }
 
 export const GET: APIRoute = async ({ props }) => {

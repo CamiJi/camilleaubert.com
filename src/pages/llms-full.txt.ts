@@ -1,5 +1,6 @@
 import { getCollection } from 'astro:content';
 import { site } from '../data/site';
+import { slugOf } from '../data/posts';
 import profile from '../data/profile.json';
 import about from '../data/about.json';
 import career from '../data/career.json';
@@ -27,7 +28,7 @@ export async function GET() {
       [
         `## ${p.data.title}`,
         '',
-        `- Source: ${site.url}/writing/${p.id}/`,
+        `- Source: ${site.url}/writing/${slugOf(p.id)}/`,
         `- Lang: ${p.data.lang ?? 'en'} · Published: ${fmtDate(p.data.date)} · Modified: ${fmtDate(p.data.dateModified ?? p.data.date)}`,
         `- Excerpt: ${p.data.excerpt}`,
         ...(p.data.linkedinUrl ? [`- LinkedIn: ${p.data.linkedinUrl}`] : []),
