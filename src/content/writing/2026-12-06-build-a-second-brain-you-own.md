@@ -4,7 +4,7 @@ date: 2026-12-06
 excerpt: "Your notes should not live in someone else's database. Markdown, Git, voice dictation and an agent: the architecture I use, for less than €2 a month."
 lang: en
 translationOf: 2026-12-06-second-cerveau-souverain
-draft: true
+draft: false
 ---
 
 ![A small figure pushes his notes into his own vault, while locked silos charge at the door](/writing/second-cerveau-souverain/cover-cartoon.jpg)

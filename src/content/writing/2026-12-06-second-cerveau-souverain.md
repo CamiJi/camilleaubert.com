@@ -4,7 +4,7 @@ date: 2026-12-06
 excerpt: "Vos notes ne devraient pas vivre dans la base de données de quelqu'un d'autre. Markdown, Git, une dictée vocale et un agent : l'architecture que j'utilise, pour moins de 2 € par mois."
 lang: fr
 translationOf: 2026-12-06-build-a-second-brain-you-own
-draft: true
+draft: false
 ---
 
 ![Un petit personnage pousse ses notes dans son propre coffre, pendant que des silos verrouillés facturent à l'entrée](/writing/second-cerveau-souverain/cover-cartoon.jpg)
