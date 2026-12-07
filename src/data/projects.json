@@ -29,7 +29,7 @@
     "images": ["/projects/geovigi-1.webp"],
     "tech": ["Python", "SQLite", "LLM Scoring", "systemd"],
     "platforms": ["email"],
-    "link": "/writing/2026-12-07-geovigi-a-job-watch-that-starts-from-your-cv/",
+    "link": "/writing/geovigi-a-job-watch-that-starts-from-your-cv/",
     "category": "Side Project"
   },
   {
