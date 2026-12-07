@@ -22,6 +22,17 @@
     "category": "Side Project"
   },
   {
+    "title": "GeoVigi",
+    "kind": "side",
+    "status": "Live · 2 profiles",
+    "description": "Cuts 300 noisy job ads down to 15 that fit: twenty-five public sources, an LLM fit score with a written rationale, and a ranked email every 72 hours — plus a seven-day market barometer. LinkedIn deliberately excluded, cost per task benchmarked instead of price per token, and CV personal data stripped before any model call.",
+    "images": ["/projects/geovigi-1.webp"],
+    "tech": ["Python", "SQLite", "LLM Scoring", "systemd"],
+    "platforms": ["email"],
+    "link": "/writing/2026-12-07-geovigi-a-job-watch-that-starts-from-your-cv/",
+    "category": "Side Project"
+  },
+  {
     "title": "Autonomous Agent Workflow & Custom RAG",
     "kind": "cegos",
     "status": "Production-ready",
