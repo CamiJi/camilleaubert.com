@@ -7,9 +7,8 @@ import projectsData from '../data/projects.json';
   <div class="container mx-auto">
     <div class="mb-16 project-header">
       <h2 class="text-3xl md:text-4xl font-heading font-bold text-maintext mb-2 flex items-center gap-4">
-          <span class="wow-slash">/</span> Featured Projects
+          <span class="text-accent">/</span> Featured Projects
         </h2>
-      <span class="block h-1 w-24 rounded-full bg-linear-to-r from-neon-violet via-neon-cyan to-neon-pink shadow-[0_0_16px_color-mix(in_srgb,var(--color-neon-cyan)_55%,transparent)] mb-4" aria-hidden="true"></span>
       <p class="text-subtext font-body text-sm max-w-md">
         A selection of professional work, published apps, and experimental prototypes.
       </p>
@@ -29,29 +28,19 @@ import projectsData from '../data/projects.json';
 
   /* Header Initial State */
   .project-header {
-    transition: opacity 0.9s cubic-bezier(0.16, 1, 0.3, 1) var(--reveal-delay, 0ms),
-      transform 0.9s cubic-bezier(0.16, 1, 0.3, 1) var(--reveal-delay, 0ms),
-      filter 0.9s cubic-bezier(0.16, 1, 0.3, 1) var(--reveal-delay, 0ms);
+    transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
   }
 
   /* Cards Initial State */
   .project-card {
-    transition: opacity 0.9s cubic-bezier(0.16, 1, 0.3, 1) var(--reveal-delay, 0ms),
-      transform 0.9s cubic-bezier(0.16, 1, 0.3, 1) var(--reveal-delay, 0ms),
-      filter 0.9s cubic-bezier(0.16, 1, 0.3, 1) var(--reveal-delay, 0ms),
-      translate 0.45s cubic-bezier(0.16, 1, 0.3, 1),
-      box-shadow 0.45s ease,
-      border-color 0.3s ease,
-      visibility 0.9s;
-    will-change: transform, opacity;
+    transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
   }
 
   /* Shared Revealed State */
   .project-header.reveal,
   .project-card.reveal {
     opacity: 1 !important;
-    transform: translate(0, 0) scale(1) !important;
-    filter: blur(0) !important;
+    transform: translateY(0) scale(1);
   }
 </style>
 

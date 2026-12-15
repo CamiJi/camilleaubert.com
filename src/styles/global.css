@@ -18,16 +18,11 @@
 }
 
 @theme {
-  /* Palette — "Wow" électrique (2026-12) : indigo-noir profond,
-     accent iris éclairci pour le texte, néons réservés aux dégradés/décors. */
-  --color-background: #070514;
-  --color-accent: #a78bfa;
-  --color-maintext: #f4f2ff;
-  --color-subtext: #aca6cc;
-  --color-neon-violet: #7c3aed;
-  --color-neon-cyan: #22d3ee;
-  --color-neon-pink: #f472b6;
-  --color-neon-amber: #fbbf24;
+  /* Palette — Neutral + Iris (dark) */
+  --color-background: #0b0b10;
+  --color-accent: #8d8af0;
+  --color-maintext: #ededf2;
+  --color-subtext: #9a9aa8;
 
   /* Fonts */
   --font-heading: "Satoshi", "Inter", system-ui, sans-serif;
@@ -35,70 +30,30 @@
 
   /* Animations */
   --animate-bounce-twice: double-bounce-pause 5.6s ease-in-out infinite;
-  --animate-spin-slow: spin-slow 14s linear infinite;
-  --animate-aurora-drift: aurora-drift 22s ease-in-out infinite alternate;
-  --animate-aurora-drift-alt: aurora-drift-alt 28s ease-in-out infinite alternate;
-  --animate-gradient-pan: gradient-pan 6s ease-in-out infinite alternate;
-  --animate-float-cue: float-cue 2.2s ease-in-out infinite;
-  --animate-pulse-ring: pulse-ring 2.4s ease-out infinite;
-  --animate-status-ping: status-ping 1.8s cubic-bezier(0, 0, 0.2, 1) infinite;
 
   @keyframes double-bounce-pause {
     0%, 5.3%, 10.7%, 100% { transform: translateY(0); }
     2.6% { transform: translateY(-8px); }
     8% { transform: translateY(-8px); }
   }
-  @keyframes spin-slow {
-    to { transform: rotate(360deg); }
-  }
-  @keyframes aurora-drift {
-    from { transform: translate3d(-6%, -4%, 0) scale(1); }
-    to { transform: translate3d(10%, 12%, 0) scale(1.25); }
-  }
-  @keyframes aurora-drift-alt {
-    from { transform: translate3d(8%, 6%, 0) scale(1.15); }
-    to { transform: translate3d(-10%, -8%, 0) scale(0.95); }
-  }
-  @keyframes gradient-pan {
-    from { background-position: 0% 50%; }
-    to { background-position: 100% 50%; }
-  }
-  @keyframes float-cue {
-    0%, 100% { transform: translateY(0); opacity: 0.9; }
-    50% { transform: translateY(8px); opacity: 0.45; }
-  }
-  @keyframes pulse-ring {
-    0% { transform: scale(1); opacity: 0.55; }
-    70%, 100% { transform: scale(2.1); opacity: 0; }
-  }
-  @keyframes status-ping {
-    0% { transform: scale(1); opacity: 0.7; }
-    80%, 100% { transform: scale(2.6); opacity: 0; }
-  }
 }
 
 @layer base {
   :root {
-    --color-background: #070514;
-    --color-accent: #a78bfa;
-    --color-maintext: #f4f2ff;
-    --color-subtext: #aca6cc;
-    --color-neon-violet: #7c3aed;
-    --color-neon-cyan: #22d3ee;
-    --color-neon-pink: #f472b6;
-    --wow-gradient: linear-gradient(115deg, var(--color-neon-violet), #4f46e5, var(--color-neon-cyan), var(--color-neon-pink));
-    --spring-ease: cubic-bezier(0.16, 1, 0.3, 1);
+    --color-background: #0b0b10;
+    --color-accent: #8d8af0;
+    --color-maintext: #ededf2;
+    --color-subtext: #9a9aa8;
   }
 
   *::selection {
-    background: var(--color-neon-violet);
-    color: #fff;
+    @apply bg-accent text-background;
   }
 
   body {
     @apply font-body antialiased text-maintext;
     background:
-      radial-gradient(ellipse 70% 50% at 50% -10%, color-mix(in srgb, var(--color-neon-violet) 22%, transparent), transparent 70%),
+      radial-gradient(ellipse 60% 45% at 50% -10%, color-mix(in srgb, var(--color-accent) 7%, transparent), transparent 70%),
       var(--color-background);
     background-attachment: fixed;
     min-height: 100vh;
@@ -112,124 +67,7 @@
   }
 }
 
-/* ---------- Aurora background (Layout.astro, aria-hidden) ---------- */
-.aurora {
-  position: fixed;
-  inset: 0;
-  z-index: -1;
-  overflow: hidden;
-  pointer-events: none;
-}
-.aurora-blob {
-  position: absolute;
-  border-radius: 9999px;
-  filter: blur(130px);
-  will-change: transform;
-}
-.aurora-blob--violet {
-  width: 46vw; height: 46vw; min-width: 320px; min-height: 320px;
-  top: -14%; left: -8%;
-  background: radial-gradient(circle, color-mix(in srgb, var(--color-neon-violet) 42%, transparent), transparent 68%);
-  animation: aurora-drift 22s ease-in-out infinite alternate;
-}
-.aurora-blob--cyan {
-  width: 38vw; height: 38vw; min-width: 280px; min-height: 280px;
-  top: 22%; right: -12%;
-  background: radial-gradient(circle, color-mix(in srgb, var(--color-neon-cyan) 30%, transparent), transparent 68%);
-  animation: aurora-drift-alt 28s ease-in-out infinite alternate;
-}
-.aurora-blob--pink {
-  width: 34vw; height: 34vw; min-width: 260px; min-height: 260px;
-  bottom: -16%; left: 26%;
-  background: radial-gradient(circle, color-mix(in srgb, var(--color-neon-pink) 24%, transparent), transparent 68%);
-  animation: aurora-drift 26s ease-in-out infinite alternate-reverse;
-}
-@media (max-width: 640px) {
-  .aurora-blob { filter: blur(60px); opacity: 0.8; }
-}
-
-/* ---------- Scroll progress bar (updated by to-top.ts) ---------- */
-#scroll-progress {
-  position: fixed;
-  top: 0; left: 0;
-  height: 3px;
-  width: 100%;
-  z-index: 60;
-  background: var(--wow-gradient);
-  background-size: 200% 100%;
-  transform: scaleX(0);
-  transform-origin: left;
-  box-shadow: 0 0 12px color-mix(in srgb, var(--color-neon-cyan) 60%, transparent);
-}
-
-/* ---------- Gradient text & titles ---------- */
-.text-wow-gradient {
-  background: var(--wow-gradient);
-  background-size: 220% 100%;
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-  animation: gradient-pan 6s ease-in-out infinite alternate;
-}
-/* Section titles: "/" en dégradé néon + halo */
-.wow-slash {
-  background: var(--wow-gradient);
-  background-size: 200% 100%;
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-  filter: drop-shadow(0 0 10px color-mix(in srgb, var(--color-neon-violet) 65%, transparent));
-  animation: gradient-pan 5s ease-in-out infinite alternate;
-}
-
-/* ---------- Cards: spotlight cursor halo + gradient border on hover ---------- */
-.spotlight {
-  position: relative;
-}
-.spotlight::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  border-radius: inherit;
-  background: radial-gradient(
-    260px circle at var(--mx, 50%) var(--my, 50%),
-    color-mix(in srgb, var(--color-accent) 20%, transparent),
-    transparent 70%
-  );
-  opacity: 0;
-  transition: opacity 0.35s ease;
-  pointer-events: none;
-  z-index: 1;
-}
-.spotlight:hover::before { opacity: 1; }
-
-.wow-card { position: relative; }
-.wow-card::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  border-radius: inherit;
-  padding: 1.5px;
-  background: linear-gradient(135deg, var(--color-neon-violet), var(--color-neon-cyan), var(--color-neon-pink));
-  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
-  -webkit-mask-composite: xor;
-  mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
-  mask-composite: exclude;
-  opacity: 0;
-  transition: opacity 0.4s ease;
-  pointer-events: none;
-  z-index: 2;
-}
-.wow-card:hover::after { opacity: 1; }
-/* Hover lift via the standalone `translate` property: independent from
-   `transform`, so it never fights the scroll-reveal transform. */
-.wow-lift { transition: translate 0.45s var(--spring-ease, cubic-bezier(0.16, 1, 0.3, 1)), box-shadow 0.45s ease, border-color 0.3s ease, background-color 0.3s ease; }
-.wow-lift:hover {
-  translate: 0 -6px;
-  box-shadow: 0 24px 50px -18px color-mix(in srgb, var(--color-neon-violet) 55%, transparent);
-}
-
-/* ---------- Accessibility — reduced motion ---------- */
+/* Accessibility — reduced motion */
 @media (prefers-reduced-motion: reduce) {
   *,
   ::before,
@@ -243,64 +81,41 @@
 
 /* Accessibility — visible focus */
 :focus-visible {
-  outline: 2px solid var(--color-neon-cyan);
+  outline: 2px solid var(--color-accent);
   outline-offset: 3px;
   border-radius: 4px;
 }
 
-/* ---------- Scroll reveal (IntersectionObserver adds .reveal) ----------
-   States here are scoped to `html.js` so no-JS visitors see everything.
-   Per-element stagger delay comes from --reveal-delay (set by reveal.ts). */
-html.js .reveal-scroll {
-  opacity: 0;
-  transform: translateY(38px);
-  filter: blur(6px);
-  transition:
-    opacity 0.9s var(--spring-ease) var(--reveal-delay, 0ms),
-    transform 0.9s var(--spring-ease) var(--reveal-delay, 0ms),
-    filter 0.9s var(--spring-ease) var(--reveal-delay, 0ms);
-  will-change: transform, opacity, filter;
-}
-html.js .reveal-scroll[data-reveal="left"] { transform: translateX(-52px); }
-html.js .reveal-scroll[data-reveal="right"] { transform: translateX(52px); }
-html.js .reveal-scroll[data-reveal="zoom"] { transform: translateY(24px) scale(0.92); }
-html.js .reveal-scroll.reveal {
-  opacity: 1;
-  transform: translate(0, 0) scale(1);
-  filter: blur(0);
-}
-
-/* Legacy hidden states (headers/cards revealed by component scripts) —
-   upgraded with blur + spring easing. */
+/* Progressive enhancement — scroll-reveal hidden states.
+   The `js` class is added to <html> by an inline script in Layout.astro.
+   Without JS these rules never apply, so all content stays visible.
+   (Placed here — not in component styles — because Astro scopes
+   component CSS and `html` would never match a scoped `.js` selector.) */
 html.js .contact-header,
 html.js .contact-footer,
 html.js .tech-header,
 html.js .project-header {
   opacity: 0;
-  transform: translateY(32px);
-  filter: blur(6px);
+  transform: translateY(20px);
 }
 html.js .contact-card,
 html.js .skill-card,
 html.js .scroll-stat {
   opacity: 0;
-  transform: translateY(38px) scale(0.96);
-  filter: blur(6px);
+  transform: translateY(20px) scale(0.95);
 }
-html.js .scroll-stat[data-reveal="left"] { transform: translateX(-52px) scale(0.98); }
-html.js .scroll-stat[data-reveal="right"] { transform: translateX(52px) scale(0.98); }
 
-/* Custom Scrollbar — dégradé néon discret */
+/* Custom Scrollbar for a cleaner look */
 ::-webkit-scrollbar {
-  width: 9px;
+  width: 8px;
 }
 ::-webkit-scrollbar-track {
   background-color: var(--color-background);
 }
 ::-webkit-scrollbar-thumb {
   border-radius: 100px;
-  background: linear-gradient(180deg, var(--color-neon-violet), var(--color-neon-cyan));
+  background-color: color-mix(in srgb, var(--color-accent), transparent 55%);
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: linear-gradient(180deg, var(--color-neon-cyan), var(--color-neon-pink));
+  background-color: color-mix(in srgb, var(--color-accent), transparent 30%);
 }

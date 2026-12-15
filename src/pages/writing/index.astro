@@ -21,9 +21,9 @@ const fmtDate = (d: Date, lang: 'en' | 'fr' = 'en') =>
       <Icon name="mdi:arrow-left" class="w-4 h-4" />
       Back to home
     </a>
-    <p class="inline-flex items-center gap-2 rounded-full border border-accent/35 bg-accent/10 px-4 py-1.5 text-accent text-xs uppercase tracking-widest font-bold font-body mt-10 shadow-[0_0_24px_color-mix(in_srgb,var(--color-neon-violet)_35%,transparent)]">Writing</p>
-    <h1 class="text-4xl md:text-6xl font-heading font-black mt-5 leading-tight tracking-tight">
-      <span class="text-wow-gradient">Field notes from production.</span>
+    <p class="text-accent text-xs uppercase tracking-widest font-semibold font-body mt-10">Writing</p>
+    <h1 class="text-4xl md:text-5xl font-heading font-bold text-maintext mt-3 leading-tight">
+      Field notes from production.
     </h1>
     <p class="text-subtext font-body text-lg leading-relaxed mt-6">
       The longer form of what goes out on LinkedIn — RAG architectures, AI-assisted
@@ -53,7 +53,7 @@ const fmtDate = (d: Date, lang: 'en' | 'fr' = 'en') =>
     {posts.map((post) => (
       <a
         href={`/writing/${slugOf(post.id)}/`}
-        class="wow-card wow-lift spotlight group block bg-accent/5 backdrop-blur-sm border border-accent/15 rounded-2xl p-6 md:p-8 hover:border-accent/50 hover:bg-accent/10 reveal-scroll" data-reveal="zoom"
+        class="group block bg-accent/5 border border-accent/10 rounded-2xl p-6 md:p-8 hover:border-accent/40 hover:bg-accent/10 transition-all"
       >
         <div class="flex items-center gap-3 mb-4">
           <img

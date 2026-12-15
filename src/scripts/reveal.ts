@@ -1,10 +1,5 @@
 // Shared scroll-reveal utility
-// Replaces duplicated IntersectionObserver logic across components.
-//
-// Stagger is applied through the CSS custom property --reveal-delay
-// (consumed by the transition in global.css / component styles), so the
-// reveal stays a pure CSS transition — smoother than setTimeout timers
-// and automatically disabled under prefers-reduced-motion.
+// Replaces duplicated IntersectionObserver logic across components
 
 interface RevealConfig {
   /** CSS selector for the elements to observe */
@@ -29,44 +24,31 @@ export function initReveal(configs: RevealConfig[]): void {
       staggerColumns = 3,
     } = config;
 
-    const elements = Array.from(document.querySelectorAll<HTMLElement>(selector)).filter(
-      (el) => !el.dataset.revealBound,
-    );
+    const elements = document.querySelectorAll(selector);
     if (elements.length === 0) return;
-    elements.forEach((el) => {
-      el.dataset.revealBound = 'true';
-    });
 
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
-          if (!entry.isIntersecting) return;
-          const target = entry.target as HTMLElement;
-          const index = elements.indexOf(target);
+          if (entry.isIntersecting) {
+            const target = entry.target as HTMLElement;
+            const index = Array.from(elements).indexOf(target);
 
-          if (staggerColumns > 0) {
-            const delay = (index % staggerColumns) * staggerDelay;
-            target.style.setProperty('--reveal-delay', `${delay}ms`);
+            if (staggerColumns > 0) {
+              const delay = (index % staggerColumns) * staggerDelay;
+              setTimeout(() => target.classList.add('reveal'), delay);
+            } else {
+              target.classList.add('reveal');
+            }
+
+            observer.unobserve(target);
           }
-          target.classList.add('reveal');
-
-          observer.unobserve(target);
         });
       },
-      { threshold, rootMargin },
+      { threshold, rootMargin }
     );
 
     elements.forEach((el) => observer.observe(el));
   });
 }
 
-/**
- * Auto-discover generic `.reveal-scroll` elements (about/now/career
- * sections) and reveal them on scroll. Safe to call repeatedly —
- * elements are bound only once (dataset.revealBound guard).
- */
-export function initRevealScroll(): void {
-  initReveal([
-    { selector: '.reveal-scroll', staggerColumns: 0, threshold: 0.12 },
-  ]);
-}

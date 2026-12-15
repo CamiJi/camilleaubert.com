@@ -79,16 +79,14 @@ const navItems: NavItem[] = [
   /* Reveal whole dock when website loads */
   .reveal-content {
     opacity: 0;
-    transform: translateY(-18px) scale(0.96);
-    filter: blur(6px);
-    animation: revealIn 0.9s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    transform: translateY(20px);
+    animation: revealIn 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
     animation-delay: 700ms;
   }
   @keyframes revealIn {
     to {
       opacity: 1;
-      transform: translateY(0) scale(1);
-      filter: blur(0);
+      transform: translateY(0);
     }
   }
 
@@ -128,11 +126,11 @@ const navItems: NavItem[] = [
   }
 
   nav.scrolling {
-    background: linear-gradient(120deg, color-mix(in srgb, var(--color-background) 78%, transparent), color-mix(in srgb, var(--color-neon-violet) 22%, transparent), color-mix(in srgb, var(--color-background) 78%, transparent));
-    border-color: color-mix(in srgb, var(--color-accent) 45%, transparent);
-    backdrop-filter: blur(20px) saturate(1.6);
-    -webkit-backdrop-filter: blur(20px) saturate(1.6);
-    box-shadow: 0 12px 40px rgb(0 0 0 / 0.45), 0 0 28px color-mix(in srgb, var(--color-neon-violet) 35%, transparent), inset 0 1px 0 rgb(255 255 255 / 0.08);
+    background-color: color-mix(in srgb, var(--color-background) 72%, transparent);
+    border-color: color-mix(in srgb, var(--color-accent) 30%, transparent);
+    backdrop-filter: blur(20px) saturate(1.4);
+    -webkit-backdrop-filter: blur(20px) saturate(1.4);
+    box-shadow: 0 12px 40px rgb(0 0 0 / 0.45);
   }
 
   /* Links — 44px de haut ; largeur flexible pour tenir à 6 dès 320px.
@@ -179,11 +177,9 @@ const navItems: NavItem[] = [
   }
 
   .dock-link.active {
-    background: linear-gradient(120deg, var(--color-neon-violet), #4f46e5, var(--color-neon-cyan));
-    background-size: 180% 100%;
-    color: #fff;
+    background-color: color-mix(in srgb, var(--color-accent) 16%, transparent);
+    color: var(--color-maintext);
     font-weight: 700;
-    box-shadow: 0 6px 22px color-mix(in srgb, var(--color-neon-violet) 55%, transparent);
   }
 
   .dock-link.active .dock-label {
@@ -205,29 +201,7 @@ const navItems: NavItem[] = [
 
   .dock-link:not(.active):hover .nav-icon {
     opacity: 1;
-    transform: translateY(-2px) scale(1.25);
-    filter: drop-shadow(0 0 8px var(--color-neon-cyan));
-  }
-
-  /* Desktop link underline grows on hover / active (desktop only —
-     on mobile the active pill gradient already carries the signal) */
-  .dock-link { position: relative; }
-  @media (min-width: 768px) {
-    .dock-link::after {
-      content: "";
-      position: absolute;
-      left: 18%;
-      right: 18%;
-      bottom: 6px;
-      height: 2px;
-      border-radius: 999px;
-      background: linear-gradient(90deg, var(--color-neon-violet), var(--color-neon-cyan), var(--color-neon-pink));
-      transform: scaleX(0);
-      transform-origin: left;
-      transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-    .dock-link:hover::after,
-    .dock-link.active::after { transform: scaleX(1); }
+    transform: scale(1.05);
   }
 
   /* Le dock reste toujours visible (décision UX : navigation persistante,
@@ -340,22 +314,15 @@ const navItems: NavItem[] = [
       font-size: inherit;
     }
 
-    /* État actif desktop : label en dégradé néon + glow, sans pastille */
+    /* Ancien état actif desktop : pas de pastille, label en gras + glow */
     .dock-link.active {
-      background: transparent;
-      box-shadow: none;
-      color: transparent;
+      background-color: transparent;
       transform: scale(1.08);
     }
 
     .dock-link.active .dock-label {
       margin-left: 0;
-      background: linear-gradient(100deg, var(--color-neon-violet), var(--color-neon-cyan), var(--color-neon-pink));
-      background-size: 200% 100%;
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
-      filter: drop-shadow(0 0 8px color-mix(in srgb, var(--color-neon-violet) 45%, transparent));
+      text-shadow: 0 0 10px color-mix(in srgb, var(--color-maintext) 30%, transparent);
     }
   }
 </style>

@@ -19,7 +19,7 @@ src/
 ├── layouts/        → single Layout.astro (SEO props per page)
 ├── data/           → JSON content model (profile, about, career, projects, tech, now)
 ├── scripts/        → to-top, reveal
-└── styles/         → global.css (design tokens: "Wow électrique", dark only)
+└── styles/         → global.css (design tokens: Neutral + Iris, dark only)
 public/
 ├── fonts/satoshi/  → Satoshi Variable woff2
 ├── projects/       → project covers (webp)

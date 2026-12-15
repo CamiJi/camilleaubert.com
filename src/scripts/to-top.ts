@@ -1,8 +1,6 @@
 // Scroll-to-top: progress ring, visibility, animated launch
-// + top scroll-progress bar (#scroll-progress in Layout.astro)
 const toTopBtn = document.getElementById('to-top');
 const progressCircle = document.getElementById('progress-circle');
-const scrollProgressBar = document.getElementById('scroll-progress');
 const circumference = 150.796;
 const arrowIcon = toTopBtn?.querySelector('.absolute');
 
@@ -13,10 +11,6 @@ function handleScroll() {
   const offset = circumference - (scrollPercentage * circumference);
   if (progressCircle) {
     progressCircle.style.strokeDashoffset = offset.toString();
-  }
-
-  if (scrollProgressBar) {
-    scrollProgressBar.style.transform = `scaleX(${scrollPercentage})`;
   }
 
   if (scrollPercentage > 0.25) {

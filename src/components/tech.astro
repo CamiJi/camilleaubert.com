@@ -20,9 +20,8 @@ const categories = localTechData.categories as Category[];
     <div class="tech-header flex flex-col gap-6 mb-16">
       <div>
         <h2 class="text-3xl md:text-4xl font-heading font-bold text-maintext mb-2 flex items-center gap-4">
-          <span class="wow-slash">/</span> Tech Stack
+          <span class="text-accent">/</span> Tech Stack
         </h2>
-        <span class="block h-1 w-24 rounded-full bg-linear-to-r from-neon-violet via-neon-cyan to-neon-pink shadow-[0_0_16px_color-mix(in_srgb,var(--color-neon-cyan)_55%,transparent)] mb-4" aria-hidden="true"></span>
         <p class="text-subtext font-body text-sm max-w-md">
           The tools and practices I work with, by domain
         </p>
@@ -32,18 +31,17 @@ const categories = localTechData.categories as Category[];
     <div class="space-y-10">
       {categories.map((category) => (
         <div class="space-y-3">
-          <h3 class="text-maintext font-body text-[11px] font-bold uppercase tracking-[0.4em] ml-1 flex items-center gap-3">
-            <span class="inline-block h-px w-10 bg-linear-to-r from-neon-violet to-neon-cyan shadow-[0_0_10px_color-mix(in_srgb,var(--color-neon-cyan)_60%,transparent)]" aria-hidden="true"></span>
+          <h3 class="text-maintext font-body text-[11px] uppercase tracking-[0.4em] ml-1">
             {category.title}
           </h3>
           
           <div class="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-5 xl:grid-cols-6 2xl:grid-cols-7 gap-5 sm:gap-8">
             {category.skills.map((skill) => (
               /* 'skill-card' class maintains reveal animation (hidden state is .js-scoped in CSS) */
-              <div class="skill-card wow-card wow-lift spotlight group relative flex items-stretch min-h-14 rounded-xl bg-accent/5 backdrop-blur-sm border border-accent/15 hover:border-accent/50 hover:bg-accent/10">
+              <div class="skill-card group relative flex items-stretch min-h-14 rounded-xl bg-accent/5 border border-accent/15 hover:border-accent/40 hover:bg-accent/10 transition-all duration-300">
                 
-                <div class="relative z-[2] shrink-0 w-12 flex items-center justify-center rounded-l-xl bg-linear-to-br from-accent/25 to-neon-cyan/10 transition-all duration-300 group-hover:from-neon-violet/40 group-hover:to-neon-cyan/25">
-                  <Icon name={skill.icon} class="w-7 h-7 transition-transform duration-300 group-hover:scale-125 group-hover:-rotate-6 drop-shadow-[0_0_8px_rgb(255_255_255/0.25)]" />
+                <div class="shrink-0 w-12 flex items-center justify-center rounded-l-xl bg-accent/15 transition-colors group-hover:bg-accent/20">
+                  <Icon name={skill.icon} class="w-7 h-7 group-hover:scale-110 transition-transform" />
                 </div>
                 
                 <div class="flex items-center px-3 py-2 overflow-hidden w-full">
@@ -65,28 +63,19 @@ const categories = localTechData.categories as Category[];
 
   /* Header Initial State */
   .tech-header {
-    transition: opacity 0.9s cubic-bezier(0.16, 1, 0.3, 1) var(--reveal-delay, 0ms),
-      transform 0.9s cubic-bezier(0.16, 1, 0.3, 1) var(--reveal-delay, 0ms),
-      filter 0.9s cubic-bezier(0.16, 1, 0.3, 1) var(--reveal-delay, 0ms);
+    transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
   }
 
   /* Initial state of the card */
   .skill-card {
-    transition: opacity 0.9s cubic-bezier(0.16, 1, 0.3, 1) var(--reveal-delay, 0ms),
-      transform 0.9s cubic-bezier(0.16, 1, 0.3, 1) var(--reveal-delay, 0ms),
-      filter 0.9s cubic-bezier(0.16, 1, 0.3, 1) var(--reveal-delay, 0ms),
-      translate 0.45s cubic-bezier(0.16, 1, 0.3, 1),
-      box-shadow 0.45s ease,
-      border-color 0.3s ease,
-      background-color 0.3s ease;
+    transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
   }
 
   /* Shared Revealed state */
   .tech-header.reveal,
   .skill-card.reveal {
     opacity: 1 !important;
-    transform: translate(0, 0) scale(1) !important;
-    filter: blur(0) !important;
+    transform: translateY(0) scale(1);
   }
 </style>
 

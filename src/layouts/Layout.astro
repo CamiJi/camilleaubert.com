@@ -123,7 +123,7 @@ const personJsonLd = {
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/site.webmanifest" />
     <link rel="canonical" href={canonical} />
-    <meta name="theme-color" content="#070514" />
+    <meta name="theme-color" content="#0b0b10" />
 
     <!-- Genre : balises non visibles, lues par les moteurs/LLMs (prénom mixte) -->
     <meta name="gender" content="male" />
@@ -163,15 +163,6 @@ const personJsonLd = {
   </head>
 
   <body class="relative min-h-screen overflow-x-hidden antialiased">
-    <!-- Aurora background (decorative, animated in global.css) -->
-    <div class="aurora" aria-hidden="true">
-      <span class="aurora-blob aurora-blob--violet"></span>
-      <span class="aurora-blob aurora-blob--cyan"></span>
-      <span class="aurora-blob aurora-blob--pink"></span>
-    </div>
-    <!-- Scroll progress (scaleX driven by to-top.ts) -->
-    <div id="scroll-progress" aria-hidden="true"></div>
-
     <!-- Skip to content -->
     <a
       href="#main-content"
@@ -186,7 +177,7 @@ const personJsonLd = {
 
     <button
       id="to-top"
-      class="fixed bottom-28 md:bottom-8 right-4 md:right-8 z-50 p-0 rounded-full bg-background/80 backdrop-blur-md border border-neon-cyan/30 shadow-[0_0_24px_color-mix(in_srgb,var(--color-neon-violet)_45%,transparent)] transition-all duration-500 translate-y-20 opacity-0 group flex items-center justify-center cursor-pointer hover:border-neon-cyan/60 hover:shadow-[0_0_34px_color-mix(in_srgb,var(--color-neon-cyan)_55%,transparent)]"
+      class="fixed bottom-28 md:bottom-8 right-4 md:right-8 z-50 p-0 rounded-full bg-background border border-accent/10 shadow-2xl transition-all duration-500 translate-y-20 opacity-0 group flex items-center justify-center cursor-pointer"
       aria-label="Back to top"
     >
       <svg class="w-14 h-14 -rotate-90">
@@ -213,10 +204,6 @@ const personJsonLd = {
 
     <script>
       import '../scripts/to-top';
-      import '../scripts/spotlight';
-      import { initRevealScroll } from '../scripts/reveal';
-      initRevealScroll();
-      document.addEventListener('astro:after-swap', initRevealScroll);
     </script>
 
     {beaconToken && (

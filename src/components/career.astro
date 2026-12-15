@@ -5,20 +5,19 @@ import CareerCard from './career-card.astro';
 ---
 
 <section id="career" class="section-container max-w-6xl mx-auto overflow-hidden">
-  <div class="container mx-auto reveal-scroll">
+  <div class="container mx-auto reveal-content" style="animation-delay: 1000ms;">
     <div>
       <h2 class="text-3xl md:text-4xl font-heading font-bold text-maintext mb-2 flex items-center gap-4">
-        <span class="wow-slash">/</span> Career
+        <span class="text-accent">/</span> Career
       </h2>
-      <span class="block h-1 w-24 rounded-full bg-linear-to-r from-neon-violet via-neon-cyan to-neon-pink shadow-[0_0_16px_color-mix(in_srgb,var(--color-neon-cyan)_55%,transparent)] mb-4" aria-hidden="true"></span>
       <p class="text-subtext font-body text-sm max-w-md pb-8">
         A brief overview of my career
       </p>
     </div>
 
     <div class="relative">
-      {/* Vertical Line — dégradé néon animé */}
-      <div class="timeline-line absolute left-2 md:left-1/2 md:-translate-x-1/2 top-5 bottom-0 w-[3px] rounded-full" aria-hidden="true"></div>
+      {/* Vertical Line*/}
+      <div class="absolute left-2 md:left-1/2 md:-translate-x-1/2 top-5 bottom-0 w-0.5 bg-linear-to-b from-accent via-white/10 to-transparent"></div>
 
       {/* Mobile View */}
       <div class="md:hidden space-y-8">
@@ -26,14 +25,11 @@ import CareerCard from './career-card.astro';
           <div class="scroll-stat relative pl-6">
             {/* Dot for mobile view*/}
             <div class="absolute left-0 top-1 z-10">
-              <div class="relative">
-                {index === 0 && <span class="absolute inset-0 rounded-full border-2 border-neon-cyan animate-pulse-ring" aria-hidden="true"></span>}
-                <div class={`w-4 h-4 rounded-full border-4 border-[#070514] relative
-                            ${index === 0 ? 'bg-linear-to-br from-neon-violet to-neon-cyan shadow-[0_0_18px_var(--color-neon-cyan)]' : 'bg-accent/60 shadow-[0_0_10px_color-mix(in_srgb,var(--color-accent)_50%,transparent)]'}`}>
-                </div>
+              <div class={`w-4 h-4 rounded-full border-4 border-[#0a0a0a] 
+                          ${index === 0 ? 'bg-accent shadow-[0_0_15px_var(--color-accent)] animate-pulse' : 'bg-accent/50'}`}>
               </div>
             </div>
-
+            
             <CareerCard item={item} variant="mobile" />
           </div>
         ))}
@@ -42,14 +38,11 @@ import CareerCard from './career-card.astro';
       {/* Desktop View */}
       <div class="hidden md:block space-y-4">
         {careerData.map((item, index) => (
-          <div class="scroll-stat relative grid grid-cols-2" data-reveal={index % 2 === 0 ? 'left' : 'right'}>
+          <div class="scroll-stat relative grid grid-cols-2">
             {/* Center Dot */}
             <div class="absolute left-1/2 -translate-x-1/2 top-1 z-10">
-              <div class="relative">
-                {index === 0 && <span class="absolute inset-0 rounded-full border-2 border-neon-cyan animate-pulse-ring" aria-hidden="true"></span>}
-                <div class={`w-4 h-4 rounded-full border-4 border-[#070514] relative
-                            ${index === 0 ? 'bg-linear-to-br from-neon-violet to-neon-cyan shadow-[0_0_18px_var(--color-neon-cyan)]' : 'bg-accent/60 shadow-[0_0_10px_color-mix(in_srgb,var(--color-accent)_50%,transparent)]'}`}>
-                </div>
+              <div class={`w-4 h-4 rounded-full border-4 border-[#0a0a0a] 
+                          ${index === 0 ? 'bg-accent shadow-[0_0_15px_var(--color-accent)] animate-pulse' : 'bg-accent/50'}`}>
               </div>
             </div>
 
@@ -74,32 +67,30 @@ import CareerCard from './career-card.astro';
 </section>
 
 <style>
-  /* Timeline : dégradé violet → cyan → rose qui défile lentement */
-  .timeline-line {
-    background: linear-gradient(180deg, var(--color-neon-violet), var(--color-neon-cyan), var(--color-neon-pink), transparent);
-    background-size: 100% 220%;
-    animation: gradient-pan 7s ease-in-out infinite alternate;
-    box-shadow: 0 0 14px color-mix(in srgb, var(--color-neon-violet) 55%, transparent);
-    opacity: 0.85;
+  /* Reveal whole section when website loads */
+  .reveal-content {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: revealIn 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
   }
-  @keyframes gradient-pan {
-    from { background-position: 50% 0%; }
-    to { background-position: 50% 100%; }
+
+  @keyframes revealIn {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
   }
 
   /* Initial state of the card (hidden states live in global.css under `html.js`) */
 
   .scroll-stat {
-    transition: opacity 0.9s cubic-bezier(0.16, 1, 0.3, 1) var(--reveal-delay, 0ms),
-      transform 0.9s cubic-bezier(0.16, 1, 0.3, 1) var(--reveal-delay, 0ms),
-      filter 0.9s cubic-bezier(0.16, 1, 0.3, 1) var(--reveal-delay, 0ms);
+    transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
   }
 
   /* Revealed state while scrolling*/
   .scroll-stat.reveal {
-    opacity: 1 !important;
-    transform: translate(0, 0) scale(1) !important;
-    filter: blur(0) !important;
+    opacity: 1;
+    transform: translateY(0) scale(1);
   }
 </style>
 
