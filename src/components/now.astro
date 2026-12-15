@@ -19,10 +19,11 @@ const fmtDate = (d: Date) =>
 ---
 
 <section id="now" class="section-container max-w-3xl mx-auto">
-  <div class="now-header reveal-content">
+  <div class="now-header reveal-scroll">
     <h2 class="text-3xl md:text-4xl font-heading font-bold text-maintext mb-2 flex items-center gap-4">
-      <span class="text-accent">/</span> {eyebrow}
+      <span class="wow-slash">/</span> {eyebrow}
     </h2>
+    <span class="block h-1 w-24 rounded-full bg-linear-to-r from-neon-violet via-neon-cyan to-neon-pink shadow-[0_0_16px_color-mix(in_srgb,var(--color-neon-cyan)_55%,transparent)] mb-4" aria-hidden="true"></span>
     <p class="text-subtext font-body text-sm max-w-md pb-8">
       {heading}
     </p>
@@ -30,7 +31,7 @@ const fmtDate = (d: Date) =>
 
   <ul class="space-y-4 mb-12">
     {bullets.map((bullet, index) => (
-      <li class="flex gap-3 now-item reveal-content" style={`animation-delay: ${200 + index * 120}ms;`}>
+      <li class="flex gap-3 now-item reveal-scroll" data-reveal="left" style={`--reveal-delay: ${index * 130}ms;`}>
         <span class="text-accent mt-1 shrink-0">
           <Icon name="mdi:arrow-right" class="w-4 h-4" />
         </span>
@@ -39,21 +40,23 @@ const fmtDate = (d: Date) =>
     ))}
   </ul>
 
-  <div class="mb-12 now-item">
-    <p class="text-maintext font-body text-sm font-semibold uppercase tracking-[0.2em] text-subtext mb-4">
+  <div class="mb-12 now-item reveal-scroll" data-reveal="zoom">
+    <p class="text-maintext font-body text-sm font-semibold uppercase tracking-[0.2em] text-subtext mb-4 flex items-center gap-3">
+      <span class="inline-block h-px w-10 bg-linear-to-r from-neon-violet to-neon-cyan" aria-hidden="true"></span>
       GitHub activity
     </p>
     <GithubActivity />
   </div>
 
-  <div class="now-item">
+  <div class="now-item reveal-scroll" data-reveal="zoom">
     <div class="flex items-baseline justify-between gap-4 mb-4">
-      <p class="text-maintext font-body text-sm font-semibold uppercase tracking-[0.2em] text-subtext">
+      <p class="text-maintext font-body text-sm font-semibold uppercase tracking-[0.2em] text-subtext flex items-center gap-3">
+        <span class="inline-block h-px w-10 bg-linear-to-r from-neon-violet to-neon-cyan" aria-hidden="true"></span>
         Latest writing
       </p>
-      <a href="/writing/" class="text-accent hover:text-maintext transition-colors text-xs flex items-center gap-1 shrink-0">
+      <a href="/writing/" class="group/all text-accent hover:text-maintext transition-colors text-xs font-semibold flex items-center gap-1 shrink-0">
         All posts
-        <Icon name="mdi:arrow-right" class="w-3.5 h-3.5" />
+        <Icon name="mdi:arrow-right" class="w-3.5 h-3.5 transition-transform duration-300 group-hover/all:translate-x-1" />
       </a>
     </div>
 
@@ -61,7 +64,7 @@ const fmtDate = (d: Date) =>
       {posts.map((post) => (
         <a
           href={`/writing/${slugOf(post.id)}/`}
-          class="group block bg-accent/5 border border-accent/10 rounded-2xl p-5 md:p-6 hover:border-accent/40 hover:bg-accent/10 transition-all"
+          class="wow-card wow-lift spotlight group block bg-accent/5 backdrop-blur-sm border border-accent/15 rounded-2xl p-5 md:p-6 hover:border-accent/50 hover:bg-accent/10"
         >
           <div class="flex items-center gap-3 mb-3">
             <img

@@ -6,31 +6,33 @@ const { eyebrow, heading, paragraphs } = aboutData;
 ---
 
 <section id="about" class="section-container max-w-3xl mx-auto">
-  <div class="about-header reveal-content">
+  <div class="about-header reveal-scroll">
     <h2 class="text-3xl md:text-4xl font-heading font-bold text-maintext mb-2 flex items-center gap-4">
-      <span class="text-accent">/</span> {eyebrow}
+      <span class="wow-slash">/</span> {eyebrow}
     </h2>
+    <span class="block h-1 w-24 rounded-full bg-linear-to-r from-neon-violet via-neon-cyan to-neon-pink shadow-[0_0_16px_color-mix(in_srgb,var(--color-neon-cyan)_55%,transparent)]" aria-hidden="true"></span>
   </div>
 
-  <h3 class="text-2xl md:text-3xl font-heading font-bold text-maintext mt-8 reveal-content">
+  <h3 class="text-2xl md:text-3xl font-heading font-bold text-maintext mt-8 reveal-scroll" data-reveal="left" style="--reveal-delay: 80ms;">
     {heading}
   </h3>
 
   <div class="mt-6 space-y-4">
     {paragraphs.map((paragraph, index) => (
-      <p class="text-subtext font-body text-base md:text-lg leading-relaxed reveal-content" style={`animation-delay: ${200 + index * 120}ms;`}>
+      <p class="text-subtext font-body text-base md:text-lg leading-relaxed reveal-scroll" data-reveal="left" style={`--reveal-delay: ${160 + index * 120}ms;`}>
         {paragraph}
       </p>
     ))}
   </div>
 
-  <div class="mt-8 reveal-content">
+  <div class="mt-8 reveal-scroll" style="--reveal-delay: 240ms;">
     <a
       href="/about/"
-      class="group inline-flex items-center gap-2 text-accent font-body text-sm hover:text-maintext transition-colors"
+      class="group inline-flex items-center gap-2 text-accent font-body text-sm font-semibold hover:text-maintext transition-colors"
     >
       Read the full story — Burgundy to enterprise AI
-      <Icon name="mdi:arrow-right" class="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
+      <Icon name="mdi:arrow-right" class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1.5" />
+      <span class="sr-only">(full story page)</span>
     </a>
   </div>
 </section>

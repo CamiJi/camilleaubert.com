@@ -9,8 +9,9 @@ import profile from '../data/profile.json';
     <div class="space-y-12">
       <div class="contact-header mb-16">
         <h2 class="text-3xl md:text-4xl font-heading font-bold text-maintext mb-2 flex items-center gap-4">
-            <span class="text-accent">/</span> Contact Me
+            <span class="wow-slash">/</span> Contact Me
           </h2>
+        <span class="block h-1 w-24 rounded-full bg-linear-to-r from-neon-violet via-neon-cyan to-neon-pink shadow-[0_0_16px_color-mix(in_srgb,var(--color-neon-cyan)_55%,transparent)] mb-4" aria-hidden="true"></span>
         <p class="text-subtext font-body text-sm max-w-md">
           Feel free to reach out. I'm always open to discussing new projects and opportunities.
         </p>
@@ -27,18 +28,20 @@ import profile from '../data/profile.json';
             href={isEmail ? undefined : social.url}
             target={isEmail ? undefined : '_blank'}
             rel={isEmail ? undefined : 'noopener noreferrer'}
-            class="contact-card group p-8 bg-accent/5 border border-accent/10 rounded-2xl hover:border-accent/40 hover:bg-accent/10 transition-all duration-300"
+            class="contact-card wow-card wow-lift spotlight group p-8 bg-accent/5 backdrop-blur-sm border border-accent/15 rounded-2xl hover:border-accent/50 hover:bg-accent/10"
           >
-            <Icon
-              name={social.icon}
-              class="w-10 h-10 text-accent mb-4 mx-auto group-hover:scale-110 transition-transform"
-            />
-            <h3 class="text-maintext font-bold mb-1">{social.name}</h3>
-            <p class="text-subtext text-xs truncate px-2">
+            <span class="relative z-[2] flex items-center justify-center w-20 h-20 mx-auto mb-4 rounded-full border border-accent/30 bg-linear-to-br from-neon-violet/30 via-accent/10 to-neon-cyan/25 shadow-[0_0_28px_color-mix(in_srgb,var(--color-neon-violet)_35%,transparent)] transition-all duration-500 group-hover:rotate-6 group-hover:scale-110 group-hover:shadow-[0_0_40px_color-mix(in_srgb,var(--color-neon-cyan)_45%,transparent)]">
+              <Icon
+                name={social.icon}
+                class="w-10 h-10 text-accent"
+              />
+            </span>
+            <h3 class="relative z-[2] text-maintext font-bold mb-1">{social.name}</h3>
+            <p class="relative z-[2] text-subtext text-xs truncate px-2">
               {social.url.replace('https://', '').replace('mailto:', '').replace('wa.me/', '+')}
             </p>
             {isEmail && (
-              <div class="flex items-center justify-center gap-2 mt-4">
+              <div class="relative z-[2] flex items-center justify-center gap-2 mt-4">
                 <a
                   href={social.url}
                   class="inline-flex items-center gap-1 rounded-full border border-accent/20 px-3 py-1 text-[11px] text-subtext hover:text-maintext hover:border-accent/40 transition-all"
@@ -91,12 +94,20 @@ import profile from '../data/profile.json';
   /* Header & Footer Initial State */
   .contact-header,
   .contact-footer {
-    transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+    transition: opacity 0.9s cubic-bezier(0.16, 1, 0.3, 1) var(--reveal-delay, 0ms),
+      transform 0.9s cubic-bezier(0.16, 1, 0.3, 1) var(--reveal-delay, 0ms),
+      filter 0.9s cubic-bezier(0.16, 1, 0.3, 1) var(--reveal-delay, 0ms);
   }
 
   /* Cards Initial State */
   .contact-card {
-    transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+    transition: opacity 0.9s cubic-bezier(0.16, 1, 0.3, 1) var(--reveal-delay, 0ms),
+      transform 0.9s cubic-bezier(0.16, 1, 0.3, 1) var(--reveal-delay, 0ms),
+      filter 0.9s cubic-bezier(0.16, 1, 0.3, 1) var(--reveal-delay, 0ms),
+      translate 0.45s cubic-bezier(0.16, 1, 0.3, 1),
+      box-shadow 0.45s ease,
+      border-color 0.3s ease,
+      background-color 0.3s ease;
   }
 
   /* Shared Revealed State */
@@ -104,7 +115,8 @@ import profile from '../data/profile.json';
   .contact-card.reveal,
   .contact-footer.reveal {
     opacity: 1 !important;
-    transform: translateY(0) scale(1);
+    transform: translate(0, 0) scale(1) !important;
+    filter: blur(0) !important;
   }
 </style>
 

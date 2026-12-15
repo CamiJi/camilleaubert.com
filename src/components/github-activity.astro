@@ -72,8 +72,8 @@ const fmtPushed = (d: string) => {
 
 <div class="grid min-w-0 lg:grid-cols-[1.7fr_1fr] gap-6">
   <!-- Contribution graph -->
-  <div class="min-w-0 bg-accent/5 border border-accent/10 rounded-2xl p-5 md:p-6">
-    <div class="flex items-baseline justify-between gap-4 mb-4">
+  <div class="wow-card spotlight min-w-0 bg-accent/5 backdrop-blur-sm border border-accent/15 rounded-2xl p-5 md:p-6 hover:border-accent/40 transition-colors duration-300">
+    <div class="relative z-[2] flex items-baseline justify-between gap-4 mb-4">
       <p class="text-maintext font-body text-sm font-medium">
         <span class="text-accent font-semibold">{activity.totalContributions}</span> contributions on GitHub
         <span class="text-subtext">· last 12 months</span>
@@ -114,7 +114,7 @@ const fmtPushed = (d: string) => {
   </div>
 
   <!-- Recent repos -->
-  <div class="min-w-0 bg-accent/5 border border-accent/10 rounded-2xl p-5 md:p-6">
+  <div class="wow-card spotlight min-w-0 bg-accent/5 backdrop-blur-sm border border-accent/15 rounded-2xl p-5 md:p-6 hover:border-accent/40 transition-colors duration-300">
     <p class="text-maintext font-body text-sm font-medium mb-4">
       Recently pushed <span class="text-subtext">· live repos</span>
     </p>
@@ -139,6 +139,19 @@ const fmtPushed = (d: string) => {
 <style>
   .gh-grid {
     margin: 0 auto;
+  }
+  /* Cellules : survol qui "pop", niveau max lumineux */
+  .gh-grid > div {
+    transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.2s ease;
+  }
+  .gh-grid > div:hover {
+    transform: scale(1.45);
+    box-shadow: 0 0 10px color-mix(in srgb, var(--color-neon-cyan) 70%, transparent);
+    position: relative;
+    z-index: 1;
+  }
+  .gh-grid > div.bg-accent {
+    box-shadow: 0 0 8px color-mix(in srgb, var(--color-accent) 65%, transparent);
   }
   @media (max-width: 1023px) {
     .gh-grid {

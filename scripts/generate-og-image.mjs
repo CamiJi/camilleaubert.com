@@ -19,18 +19,18 @@ const card = Buffer.from(`
 <svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <radialGradient id="glow" cx="22%" cy="0%" r="75%">
-      <stop offset="0%" stop-color="#8d8af0" stop-opacity="0.16"/>
-      <stop offset="60%" stop-color="#8d8af0" stop-opacity="0.04"/>
-      <stop offset="100%" stop-color="#8d8af0" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.16"/>
+      <stop offset="60%" stop-color="#a78bfa" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
     </radialGradient>
   </defs>
-  <rect width="${W}" height="${H}" fill="#0b0b10"/>
+  <rect width="${W}" height="${H}" fill="#070514"/>
   <rect width="${W}" height="${H}" fill="url(#glow)"/>
   <g font-family="Satoshi, sans-serif">
-    <text x="90" y="200" font-size="30" font-weight="700" letter-spacing="3" fill="#8d8af0">AI SOLUTIONS ARCHITECT</text>
-    <text x="86" y="310" font-size="90" font-weight="700" fill="#ededf2">Camille Aubert</text>
-    <rect x="92" y="348" width="200" height="4" fill="#8d8af0" opacity="0.8"/>
-    <text x="90" y="420" font-size="31" font-weight="500" fill="#9a9aa8">Enterprise RAG &#183; Agents &#183; AI-assisted delivery</text>
+    <text x="90" y="200" font-size="30" font-weight="700" letter-spacing="3" fill="#a78bfa">AI SOLUTIONS ARCHITECT</text>
+    <text x="86" y="310" font-size="90" font-weight="700" fill="#f4f2ff">Camille Aubert</text>
+    <rect x="92" y="348" width="200" height="4" fill="#a78bfa" opacity="0.8"/>
+    <text x="90" y="420" font-size="31" font-weight="500" fill="#aca6cc">Enterprise RAG &#183; Agents &#183; AI-assisted delivery</text>
     <text x="90" y="540" font-size="28" font-weight="500" fill="#6a6a78">camilleaubert.com</text>
   </g>
 </svg>`);
@@ -48,7 +48,7 @@ const badge = await sharp('public/brand/logo-ca-monogram.png')
 const border = Buffer.from(`
 <svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg">
   <rect x="${TILE_X}" y="${TILE_Y}" width="${TILE}" height="${TILE}" rx="40"
-    fill="none" stroke="#8d8af0" stroke-opacity="0.35" stroke-width="2"/>
+    fill="none" stroke="#a78bfa" stroke-opacity="0.35" stroke-width="2"/>
 </svg>`);
 
 await sharp(card)
