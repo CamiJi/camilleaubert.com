@@ -7,7 +7,7 @@ translationOf: 2026-12-17-deuil-de-sa-competence-ia
 draft: false
 ---
 
-![A lone man on a night platform, facing a high-speed train arriving in a violet halo](/writing/deuil-de-sa-competence-ia/couverture.webp)
+![A lone man on a night platform, facing a high-speed train arriving in a violet halo](/writing/deuil-de-sa-competence-ia/couverture-premium.webp)
 
 There is a precise moment when you understand that the skill you spent ten years building is not going to disappear: it is going to change status. What was rare becomes abundant. And what is abundant no longer bills the same way.
 
@@ -17,7 +17,7 @@ Elisabeth Kübler-Ross described five reactions to loss: denial, anger, bargaini
 
 ## 1. Denial — "It's a gadget, it won't hold up in production"
 
-![The man, seen from behind, looks at his phone while a high-speed train passes behind him](/writing/deuil-de-sa-competence-ia/01-deni.webp)
+![The man, seen from behind, looks at his phone while a high-speed train passes behind him](/writing/deuil-de-sa-competence-ia/01-deni-premium.webp)
 
 This is the most comfortable stage, and the most common. You try a model with no context, no tools, no guardrails; it gets things wrong; you conclude that AI hallucinates too much to be useful for anything.
 
@@ -27,7 +27,7 @@ The tell: your last serious attempt was six months ago, and you are still quotin
 
 ## 2. Anger — "It's dishonest, it produces slop"
 
-![The man faces the train, one arm raised, in the beam of its headlight](/writing/deuil-de-sa-competence-ia/02-colere.webp)
+![The man faces the train, one arm raised, in the beam of its headlight](/writing/deuil-de-sa-competence-ia/02-colere-premium.webp)
 
 Anger arrives when denial gives way. Often on the day a colleague ships in an afternoon what used to take you a week. You then attack the quality, the ethics, the intellectual property, the dumbing-down of the craft.
 
@@ -37,7 +37,7 @@ The tell: you talk more often about the tool's flaws than about what you shipped
 
 ## 3. Bargaining — "Fine, but only for docs and tests"
 
-![The man holds an open train door, suitcase at his feet](/writing/deuil-de-sa-competence-ia/03-marchandage.webp)
+![The man holds an open train door, suitcase at his feet](/writing/deuil-de-sa-competence-ia/03-marchandage-premium.webp)
 
 You concede the periphery to save the core. Documentation, unit tests, status reports: everything you never enjoyed writing becomes the territory you give up.
 
@@ -47,7 +47,7 @@ The tell: you keep a private list of what "AI will never be able to do".
 
 ## 4. Depression — "What am I even for now?"
 
-![The man sits alone on a bench under a single lamp, on an empty platform](/writing/deuil-de-sa-competence-ia/04-depression.webp)
+![The man sits alone on a bench under a single lamp, on an empty platform](/writing/deuil-de-sa-competence-ia/04-depression-premium.webp)
 
 This is the trough, and the one nobody talks about. You look at ten years of reflexes, of hours spent mastering a syntax, a tool, a method — and you realise the barrier to entry has vanished.
 
@@ -57,7 +57,7 @@ The tell: you avoid the topics where you used to be the reference.
 
 ## 5. Acceptance — "I'm no longer the executor, I'm the architect"
 
-![The man stands in the driver's cab, hand on the lever, the track lit ahead of him](/writing/deuil-de-sa-competence-ia/05-acceptation.webp)
+![The man stands in the driver's cab, hand on the lever, the track lit ahead of him](/writing/deuil-de-sa-competence-ia/05-acceptation-premium.webp)
 
 Scarcity moves up one level. Raw production is worth almost nothing; what stays expensive is what the model cannot carry alone.
 

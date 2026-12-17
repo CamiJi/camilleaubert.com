@@ -7,7 +7,7 @@ translationOf: 2026-12-17-grieving-your-craft-in-the-age-of-ai
 draft: false
 ---
 
-![Un homme seul sur un quai de nuit, face à un train à grande vitesse qui arrive dans un halo violet](/writing/deuil-de-sa-competence-ia/couverture.webp)
+![Un homme seul sur un quai de nuit, face à un train à grande vitesse qui arrive dans un halo violet](/writing/deuil-de-sa-competence-ia/couverture-premium.webp)
 
 Il y a un moment précis où l'on comprend que la compétence qu'on a mis dix ans à construire ne va pas disparaître : elle va changer de statut. Ce qui était rare devient abondant. Et ce qui est abondant ne se facture plus de la même façon.
 
@@ -17,7 +17,7 @@ Elisabeth Kübler-Ross a décrit cinq réactions face à une perte : le déni, l
 
 ## 1. Le déni — « C'est un gadget, ça ne tient pas en production »
 
-![L'homme, de dos, regarde son téléphone pendant qu'un train à grande vitesse passe derrière lui](/writing/deuil-de-sa-competence-ia/01-deni.webp)
+![L'homme, de dos, regarde son téléphone pendant qu'un train à grande vitesse passe derrière lui](/writing/deuil-de-sa-competence-ia/01-deni-premium.webp)
 
 C'est la phase la plus confortable, et la plus répandue. On teste un modèle sans contexte, sans outils, sans garde-fous ; il se trompe ; on conclut que l'IA hallucine trop pour servir à quelque chose.
 
@@ -27,7 +27,7 @@ Le signe qui ne trompe pas : votre dernier essai sérieux date de six mois, et v
 
 ## 2. La colère — « C'est malhonnête, ça produit du slop »
 
-![L'homme fait face au train, un bras levé, dans le faisceau de son phare](/writing/deuil-de-sa-competence-ia/02-colere.webp)
+![L'homme fait face au train, un bras levé, dans le faisceau de son phare](/writing/deuil-de-sa-competence-ia/02-colere-premium.webp)
 
 La colère arrive quand le déni cède. Souvent le jour où un collègue livre en une après-midi ce qui vous prenait la semaine. On attaque alors la qualité, l'éthique, la propriété intellectuelle, l'appauvrissement du métier.
 
@@ -37,7 +37,7 @@ Le signe : vous parlez plus souvent des défauts de l'outil que de ce que vous a
 
 ## 3. Le marchandage — « D'accord, mais seulement pour la doc et les tests »
 
-![L'homme retient une portière de train ouverte, valise à ses pieds](/writing/deuil-de-sa-competence-ia/03-marchandage.webp)
+![L'homme retient une portière de train ouverte, valise à ses pieds](/writing/deuil-de-sa-competence-ia/03-marchandage-premium.webp)
 
 On concède la périphérie pour sauver le cœur. La documentation, les tests unitaires, les comptes rendus : tout ce qu'on n'aimait pas écrire devient le territoire cédé.
 
@@ -47,7 +47,7 @@ Le signe : vous avez, dans un coin de votre tête, une liste de ce que « l'IA n
 
 ## 4. La dépression — « À quoi je sers maintenant ? »
 
-![L'homme assis seul sur un banc, sous un unique lampadaire, sur un quai vide](/writing/deuil-de-sa-competence-ia/04-depression.webp)
+![L'homme assis seul sur un banc, sous un unique lampadaire, sur un quai vide](/writing/deuil-de-sa-competence-ia/04-depression-premium.webp)
 
 C'est le creux, et celui dont personne ne parle. On regarde dix ans d'automatismes, d'heures passées à maîtriser une syntaxe, un outil, une méthode — et on constate que la barrière à l'entrée a disparu.
 
@@ -57,7 +57,7 @@ Le signe : vous évitez les sujets sur lesquels vous étiez la référence.
 
 ## 5. L'acceptation — « Je ne suis plus l'exécutant, je suis l'architecte »
 
-![L'homme debout dans la cabine de conduite, la main sur la manette, la voie éclairée devant lui](/writing/deuil-de-sa-competence-ia/05-acceptation.webp)
+![L'homme debout dans la cabine de conduite, la main sur la manette, la voie éclairée devant lui](/writing/deuil-de-sa-competence-ia/05-acceptation-premium.webp)
 
 La rareté se déplace d'un cran vers le haut. La production brute ne vaut presque plus rien ; ce qui reste cher, c'est ce que le modèle ne peut pas porter seul.
 
