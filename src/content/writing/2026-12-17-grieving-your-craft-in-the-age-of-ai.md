@@ -7,7 +7,7 @@ translationOf: 2026-12-17-deuil-de-sa-competence-ia
 draft: false
 ---
 
-![A lone man on a night platform, facing a train arriving in a violet halo](/writing/deuil-de-sa-competence-ia/couverture.webp)
+![A lone man on a night platform, facing a high-speed train arriving in a violet halo](/writing/deuil-de-sa-competence-ia/couverture.webp)
 
 There is a precise moment when you understand that the skill you spent ten years building is not going to disappear: it is going to change status. What was rare becomes abundant. And what is abundant no longer bills the same way.
 
@@ -17,7 +17,7 @@ Elisabeth Kübler-Ross described five reactions to loss: denial, anger, bargaini
 
 ## 1. Denial — "It's a gadget, it won't hold up in production"
 
-![The man, seen from behind, looks at his phone while a violet train passes behind him](/writing/deuil-de-sa-competence-ia/01-deni.webp)
+![The man, seen from behind, looks at his phone while a high-speed train passes behind him](/writing/deuil-de-sa-competence-ia/01-deni.webp)
 
 This is the most comfortable stage, and the most common. You try a model with no context, no tools, no guardrails; it gets things wrong; you conclude that AI hallucinates too much to be useful for anything.
 
@@ -37,7 +37,7 @@ The tell: you talk more often about the tool's flaws than about what you shipped
 
 ## 3. Bargaining — "Fine, but only for docs and tests"
 
-![The man holds back a closing train door with one hand, suitcase in the other](/writing/deuil-de-sa-competence-ia/03-marchandage.webp)
+![The man holds an open train door, suitcase at his feet](/writing/deuil-de-sa-competence-ia/03-marchandage.webp)
 
 You concede the periphery to save the core. Documentation, unit tests, status reports: everything you never enjoyed writing becomes the territory you give up.
 

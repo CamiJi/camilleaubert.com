@@ -7,7 +7,7 @@ translationOf: 2026-12-17-grieving-your-craft-in-the-age-of-ai
 draft: false
 ---
 
-![Un homme seul sur un quai de nuit, face à un train qui arrive dans un halo violet](/writing/deuil-de-sa-competence-ia/couverture.webp)
+![Un homme seul sur un quai de nuit, face à un train à grande vitesse qui arrive dans un halo violet](/writing/deuil-de-sa-competence-ia/couverture.webp)
 
 Il y a un moment précis où l'on comprend que la compétence qu'on a mis dix ans à construire ne va pas disparaître : elle va changer de statut. Ce qui était rare devient abondant. Et ce qui est abondant ne se facture plus de la même façon.
 
@@ -17,7 +17,7 @@ Elisabeth Kübler-Ross a décrit cinq réactions face à une perte : le déni, l
 
 ## 1. Le déni — « C'est un gadget, ça ne tient pas en production »
 
-![L'homme, de dos, regarde son téléphone pendant qu'un train violet passe derrière lui](/writing/deuil-de-sa-competence-ia/01-deni.webp)
+![L'homme, de dos, regarde son téléphone pendant qu'un train à grande vitesse passe derrière lui](/writing/deuil-de-sa-competence-ia/01-deni.webp)
 
 C'est la phase la plus confortable, et la plus répandue. On teste un modèle sans contexte, sans outils, sans garde-fous ; il se trompe ; on conclut que l'IA hallucine trop pour servir à quelque chose.
 
@@ -37,7 +37,7 @@ Le signe : vous parlez plus souvent des défauts de l'outil que de ce que vous a
 
 ## 3. Le marchandage — « D'accord, mais seulement pour la doc et les tests »
 
-![L'homme retient de la main une porte de train qui se referme, valise à la main](/writing/deuil-de-sa-competence-ia/03-marchandage.webp)
+![L'homme retient une portière de train ouverte, valise à ses pieds](/writing/deuil-de-sa-competence-ia/03-marchandage.webp)
 
 On concède la périphérie pour sauver le cœur. La documentation, les tests unitaires, les comptes rendus : tout ce qu'on n'aimait pas écrire devient le territoire cédé.
 
