@@ -4,7 +4,7 @@ date: 2026-12-17
 excerpt: "Le déni, la colère, le marchandage, la dépression, l'acceptation : quand une machine automatise le geste qu'on a mis dix ans à maîtriser, on ne traverse pas une mise à jour d'outils. On traverse une perte."
 lang: fr
 translationOf: 2026-12-17-grieving-your-craft-in-the-age-of-ai
-draft: true
+draft: false
 ---
 
 ![Un homme seul sur un quai de nuit, face à un train qui arrive dans un halo violet](/writing/deuil-de-sa-competence-ia/couverture.webp)

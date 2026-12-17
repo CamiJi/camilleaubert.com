@@ -4,7 +4,7 @@ date: 2026-12-17
 excerpt: "Denial, anger, bargaining, depression, acceptance: when a machine automates the gesture you spent ten years mastering, you are not going through a tool upgrade. You are going through a loss."
 lang: en
 translationOf: 2026-12-17-deuil-de-sa-competence-ia
-draft: true
+draft: false
 ---
 
 ![A lone man on a night platform, facing a train arriving in a violet halo](/writing/deuil-de-sa-competence-ia/couverture.webp)
