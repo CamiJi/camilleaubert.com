@@ -33,6 +33,17 @@
     "category": "Side Project"
   },
   {
+    "title": "Généalogie Aubert",
+    "kind": "side",
+    "status": "Live · 900+ records",
+    "description": "A family tree rebuilt from primary records since autumn 2026: 900+ people and 5,000 source-backed assertions kept in a private JSON second brain, projected to a public Laravel site — fan chart with generation year rings, classic pedigree with siblings, geocoded life-place map, and a privacy filter (minors hidden, presumed living reduced to name + birth year).",
+    "images": ["/projects/genealogie-1.webp"],
+    "tech": ["Laravel", "PHP 8.4", "SQLite", "Tailwind CSS 4", "Leaflet"],
+    "platforms": ["web"],
+    "link": "https://genealogie.camilleaubert.com",
+    "category": "Side Project"
+  },
+  {
     "title": "Autonomous Agent Workflow & Custom RAG",
     "kind": "cegos",
     "status": "Production-ready",
