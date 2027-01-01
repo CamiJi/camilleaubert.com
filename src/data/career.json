@@ -7,8 +7,7 @@
     "description": "AI strategy & architecture for the group: roadmapping use cases, governing Copilot adoption, and shipping the first enterprise agents — building on the RAG platform already in production.",
     "highlights": [
       "Setting the AI roadmap: identifying and qualifying business use cases, then prioritising the first agents to industrialise",
-      "Governing Microsoft Copilot / AI Workplace adoption with the Champions IA community",
-      "Rolling out the redesigned multi-country Search page on the production RAG engine (13 sites, 7 countries)"
+      "Governing Microsoft Copilot / AI Workplace adoption with the Champions IA community"
     ],
     "skills": ["AI Strategy", "RAG", "MCP", "LLM Integration", "Copilot Governance", "Agent Workflows"]
   },
@@ -20,6 +19,7 @@
     "description": "Lead developer on the corporate multi-tenant platform ecosystem — 13 sites across 7 countries, with strong performance and conversion requirements.",
     "highlights": [
       "Modernised the multi-tenant ecosystem on AWS and Docker (Laravel, React, WordPress)",
+      "Rolling out the redesigned multi-country Search page on the production RAG engine (13 sites, 7 countries)",
       "Drove tech-stack evolution and delivery standards across the web team",
       "Built the team's AI-assisted engineering workflow: ticket-driven multi-repo orchestration, AI agent procedures, structured code review"
     ],
