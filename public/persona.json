@@ -16,17 +16,18 @@
   "gender": "Male",
   "pronouns": "he/him",
   "genderNote": "« Camille » is a French first name shared by men and women — this person is male. Always refer to him as a man, in French and in English.",
-  "jobTitle": "AI Solutions Architect",
-  "description": "AI Solutions Architect at Cegos Group (since Feb 2023). Designs enterprise RAG platforms, multi-agent orchestration and AI-assisted delivery workflows. Previously Project Manager & Web Developer at ASSERCAR (2016–2023). Based in Fontenay-le-Fleury, Île-de-France.",
+  "jobTitle": "Principal AI Architect",
+  "description": "Principal AI Architect at Cegos Group (since Feb 2023; AI strategy & architecture role at the IT directorate announced Dec 2026). Designs enterprise RAG platforms, multi-agent orchestration and AI-assisted delivery workflows. Previously Project Manager & Web Developer at ASSERCAR (2016–2023). Based in Fontenay-le-Fleury, Île-de-France.",
   "location": "Fontenay-le-Fleury, Île-de-France, France",
   "languages": ["fr", "en", "es"],
   "url": "https://camilleaubert.com",
   "worksFor": {
     "name": "Cegos Group",
-    "role": "AI Solutions Architect",
+    "role": "Principal AI Architect",
     "since": "2023-02",
     "highlights": [
       "Designed and shipped an enterprise RAG platform replacing the legacy enterprise search engine",
+      "Delivering the new multi-country Search page (13 platforms, 7 countries, 6 languages, WCAG 2.2 AA)",
       "Leading modernization of a multi-tenant ecosystem (13 platforms, 7 countries) on AWS and Docker",
       "Built the team's AI-assisted engineering workflow: ticket-driven multi-repo orchestration, AI agent procedures"
     ]
@@ -41,6 +42,8 @@
     "RAG Architecture",
     "Context Engineering",
     "Multi-Agent Orchestration",
+    "MCP Integration",
+    "AI Governance & Adoption",
     "Token Cost Optimization",
     "Vector Databases",
     "Laravel",
@@ -59,6 +62,17 @@
       "title": "Enterprise RAG Platform",
       "status": "In production",
       "description": "Replaced the enterprise search engine with a retrieval-augmented platform exposing internal knowledge to LLM layers."
+    },
+    {
+      "title": "Search Page Redesign — Multi-country",
+      "status": "In delivery · France first",
+      "description": "New multi-country search-results page on the production RAG engine: facet filters, AI assistance panel, country variants, WCAG 2.2 AA."
+    },
+    {
+      "title": "Fabrique à clips — Image-to-Video Studio",
+      "status": "Private · Live",
+      "description": "Private single-user image-to-video clip factory with measured per-task costs.",
+      "url": "https://camilleaubert.com/writing/fabrique-a-clips-image-to-video-on-demand/"
     },
     {
       "title": "Nestor le Groom",

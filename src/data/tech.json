@@ -6,6 +6,8 @@
         { "name": "RAG Architecture", "icon": "mdi:brain" },
         { "name": "Context Engineering", "icon": "mdi:message-processing" },
         { "name": "Multi-Agent Orchestration", "icon": "mdi:robot" },
+        { "name": "MCP Integration", "icon": "mdi:link-variant" },
+        { "name": "AI Governance & Adoption", "icon": "mdi:gavel" },
         { "name": "Token Cost Optimization", "icon": "mdi:chart-line" },
         { "name": "Vector Databases", "icon": "mdi:database-search" }
       ]

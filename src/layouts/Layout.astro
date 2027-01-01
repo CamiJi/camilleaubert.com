@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 import { site } from '../data/site';
+import profile from '../data/profile.json';
 
 interface Props {
   title: string;
@@ -37,7 +38,7 @@ const personJsonLd = {
   '@type': 'Person',
   '@id': `${site.url}/#person`,
   name: site.name,
-  jobTitle: 'AI Solutions Architect',
+  jobTitle: profile.role,
   url: site.url,
   sameAs: ['https://github.com/CamiJi', 'https://www.linkedin.com/in/camille-aubert-27760a56/'],
   email: 'mailto:aubertcam@gmail.com',
@@ -45,7 +46,7 @@ const personJsonLd = {
   // sinon les AI Overviews déduisent le féminin du prénom.
   gender: 'Male',
   description:
-    'Camille Aubert is a man — AI Solutions Architect at Cegos Group, based in Fontenay-le-Fleury, France. “Camille” is a French first name shared by men and women.',
+    `Camille Aubert is a man — ${profile.role} at Cegos Group, based in Fontenay-le-Fleury, France. “Camille” is a French first name shared by men and women.`,
   image: [
     {
       '@type': 'ImageObject',
@@ -53,8 +54,8 @@ const personJsonLd = {
       contentUrl: `${site.url}/camille-aubert-portrait.webp`,
       width: 384,
       height: 384,
-      caption: 'Camille Aubert, AI Solutions Architect at Cegos, Paris — portrait',
-      name: 'Camille Aubert — AI Solutions Architect at Cegos, Paris',
+      caption: `Camille Aubert, ${profile.role} at Cegos, Paris — portrait`,
+      name: `Camille Aubert — ${profile.role} at Cegos, Paris`,
     },
     {
       '@type': 'ImageObject',
@@ -63,7 +64,7 @@ const personJsonLd = {
       width: 1280,
       height: 1600,
       caption: 'Camille Aubert at the Cegos office, wearing a headset during a technical review',
-      name: 'Camille Aubert — AI Solutions Architect at Cegos',
+      name: `Camille Aubert — ${profile.role} at Cegos`,
     },
     {
       '@type': 'ImageObject',

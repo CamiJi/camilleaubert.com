@@ -1,17 +1,18 @@
 [
   {
     "company": "Cegos Group",
-    "role": "AI Solutions Architect",
+    "role": "Principal AI Architect",
     "period": "Feb 2023 — Present",
     "type": "Full time job",
-    "description": "Leading the technical evolution of the corporate multi-tenant platform ecosystem, and making AI a core part of how the team ships software.",
+    "description": "Full-stack developer since Feb 2023 on the corporate multi-tenant platform ecosystem, now moving into an AI strategy & architecture role at the IT directorate (announced December 2026, progressive transition): use-case roadmapping, Copilot governance, and the first enterprise agents.",
     "highlights": [
-      "Designed and shipped an enterprise RAG platform that safely exposes internal knowledge to LLM layers — built to replace the legacy enterprise search engine",
-      "Leading the modernization of the multi-tenant ecosystem (13 platforms across 7 countries) on AWS and Docker",
+      "Designed and shipped an enterprise RAG platform that safely exposes internal knowledge to LLM layers — built to replace the legacy enterprise search engine, in production since late summer 2026",
+      "Delivering the new multi-country Search page on that engine: facet filters, AI assistance panel, country variants across 13 sites / 7 countries",
+      "Leading the modernization of the multi-tenant ecosystem on AWS and Docker",
       "Built the team's AI-assisted engineering workflow: ticket-driven multi-repo orchestration, AI agent procedures, structured code review",
       "Driving tech-stack evolution across Laravel, React, WordPress"
     ],
-    "skills": ["RAG", "LLM Integration", "Laravel", "React", "AWS", "Docker", "CI/CD"]
+    "skills": ["AI Strategy", "RAG", "MCP", "LLM Integration", "Laravel", "React", "AWS", "Docker", "CI/CD"]
   },
   {
     "company": "ASSERCAR",

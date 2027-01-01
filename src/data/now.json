@@ -1,9 +1,9 @@
 {
   "eyebrow": "Now",
-  "heading": "What I'm up to",
+  "heading": "What I'm up to — updated January 2027",
   "bullets": [
-    "Shipping an enterprise RAG platform to production — the full write-up is in Writing.",
-    "Building AI automation that runs delivery workflows end-to-end: ticket in, deployed feature out, across repositories.",
-    "Exploring multi-agent orchestration and MCP."
+    "Moving from full-stack delivery to AI strategy & architecture at Cegos' IT directorate (announced December 2026): AI use-case roadmapping, Copilot governance, and the first enterprise agents — while handing over the web platform.",
+    "Finishing the new multi-country Search page on top of the RAG engine already in production — filters, AI assistance, and country variants.",
+    "Writing and building in the open: sovereign second brain, source-backed genealogy, and a private image-to-video clip factory — costs measured, not guessed."
   ]
 }

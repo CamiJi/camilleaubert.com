@@ -11,6 +11,17 @@
     "category": "Applied AI Systems"
   },
   {
+    "title": "Search Page Redesign — Multi-country",
+    "kind": "cegos",
+    "status": "In delivery · France first",
+    "description": "The new search-results page built on the production RAG engine: tabs for courses and resources, facet filters (domain, city, duration, price), an AI assistance panel with 'Suggested by AI' cards and top-3 comparison, country variants for markets without a chatbot — rolled out France first, then declined across 13 sites and 7 countries in 6 languages, WCAG 2.2 AA audited.",
+    "images": ["/projects/search-redesign-1.webp"],
+    "tech": ["Laravel", "RAG", "Valkey", "WCAG 2.2 AA", "i18n"],
+    "platforms": ["web"],
+    "link": "/writing/replacing-saas-search-with-homegrown-rag/",
+    "category": "Applied AI Systems"
+  },
+  {
     "title": "Nestor le Groom",
     "kind": "side",
     "status": "POC · Live",
@@ -53,6 +64,28 @@
     "platforms": ["web"],
     "link": "",
     "category": "Autonomous AI Systems"
+  },
+  {
+    "title": "Fabrique à clips — Image-to-Video Studio",
+    "kind": "side",
+    "status": "Private · Live",
+    "description": "A private, single-user clip factory: a $0.01 image is generated and validated before any $0.20 video call, an ffmpeg ping-pong doubles clip duration for free, and a small server orchestrates everything with no GPU. The address stays private — the write-up covers architecture, real costs and bugs.",
+    "images": ["/projects/fabrique-clips-1.webp"],
+    "tech": ["Python", "ffmpeg", "Venice AI", "LLM Framing"],
+    "platforms": ["web"],
+    "link": "/writing/fabrique-a-clips-image-to-video-on-demand/",
+    "category": "Side Project"
+  },
+  {
+    "title": "Sovereign Second Brain",
+    "kind": "side",
+    "status": "In daily use",
+    "description": "A personal second brain that answers from its own files: Markdown in a private Git repo, voice capture from the phone, and a coding agent as the query interface — under €2 a month, no vendor lock-in, every answer sourced to a note.",
+    "images": ["/writing/second-cerveau-souverain/cover-cartoon.jpg"],
+    "tech": ["Markdown", "Git", "OpenCode", "MCP"],
+    "platforms": ["web"],
+    "link": "/writing/build-a-second-brain-you-own/",
+    "category": "Side Project"
   },
   {
     "title": "Cegos Env Switcher",

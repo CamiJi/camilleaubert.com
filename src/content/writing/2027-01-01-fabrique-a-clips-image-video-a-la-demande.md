@@ -7,6 +7,8 @@ translationOf: 2027-01-01-fabrique-a-clips-image-to-video-on-demand
 draft: false
 ---
 
+![Couverture Fabrique à clips : une image validée devient un clip vidéo en boucle](/writing/fabrique-a-clips/cover.webp)
+
 *Application privée, mono-utilisateur, hébergée sur mon serveur personnel. L'adresse n'est pas publiée ici : cet article parle de technique, de coûts et d'apprentissages — pas d'accès.*
 
 ## Le problème : payer la vidéo avant de savoir ce qu'elle montre

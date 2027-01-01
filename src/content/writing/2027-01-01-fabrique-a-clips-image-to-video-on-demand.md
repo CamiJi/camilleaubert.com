@@ -7,6 +7,8 @@ translationOf: 2027-01-01-fabrique-a-clips-image-video-a-la-demande
 draft: false
 ---
 
+![Fabrique à clips cover: a validated still becomes a looping video clip](/writing/fabrique-a-clips/cover.webp)
+
 *A private, single-user application hosted on my personal server. The address is deliberately not published here: this article is about technique, costs and lessons — not about access.*
 
 ## The problem: paying for video before knowing what it shows
