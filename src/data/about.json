@@ -5,5 +5,15 @@
     "For ten years I've built business software — first as a project manager who shipped code, now as the person who designs the systems and the workflows around them.",
     "At Cegos, I lead the technical evolution of a multi-country platform ecosystem, and I've made AI a core part of how the team ships: retrieval systems that expose enterprise knowledge safely to LLMs, and automation that turns a Jira ticket into a deployed feature across repositories. Since December 2026, that work has grown into an AI strategy and architecture role at the IT directorate — use-case roadmapping, Copilot governance, and the first enterprise agents.",
     "I care about the 1% — the last percent of polish, reliability, and craft that separates tools people use from tools people trust."
+  ],
+  "timeline": [
+    { "period": "2003", "title": "Humanities baccalauréat", "place": "Chalon-sur-Saône, Bourgogne", "detail": "Lycée Émiland Gauthey — sport-études handball." },
+    { "period": "2003 — 2008", "title": "Université de Bourgogne", "place": "Dijon", "detail": "Sociology & social intervention — Licence." },
+    { "period": "2008 — 2010", "title": "Master's — Grenoble & Madrid, Quito & New Delhi", "place": "Grenoble · Quito · Madrid · New Delhi", "detail": "Master 1 at the Université de Grenoble, then a four-month-plus internship at Ecuador Experience in Quito (with Xavier Amigo). Master 2 in Madrid (Erasmus semester), with a six-month internship at Shanti Travel in New Delhi." },
+    { "period": "2010 — 2011", "title": "Shanti Travel", "place": "New Delhi & Ladakh, India", "detail": "Logistics Manager — ground logistics in the Himalayas. Where they nicknamed me “Camiji”." },
+    { "period": "2012 — 2014", "title": "Marco Vasco", "place": "Paris", "detail": "Travel designer — tailor-made trips to China, Indonesia and Mongolia." },
+    { "period": "2015 — 2016", "title": "Webforce3", "place": "Nanterre", "detail": "Web developer training — the professional reconversion that changed everything." },
+    { "period": "2016 — 2023", "title": "ASSERCAR", "place": "Paris / Île-de-France", "detail": "Web developer, then Project Manager — business applications, PHP/SQL depth, from unversioned code to structured production." },
+    { "period": "2023 — Present", "title": "Cegos", "place": "Paris / Île-de-France", "detail": "Full-stack developer → Principal AI Architect — enterprise platforms at scale, RAG in production, Search page redesign, AI strategy at the IT directorate since Dec 2026." }
   ]
 }

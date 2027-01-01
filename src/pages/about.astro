@@ -2,6 +2,7 @@
 import { Icon } from 'astro-icon/components';
 import Layout from '../layouts/Layout.astro';
 import profile from '../data/profile.json';
+import aboutData from '../data/about.json';
 import { site } from '../data/site';
 
 const pageUrl = `${site.url}/about/`;
@@ -65,16 +66,7 @@ const aboutJsonLd = {
   image: [portrait, india, office, workstation],
 };
 
-const timeline = [
-  { period: '2003', title: 'Humanities baccalauréat', place: 'Chalon-sur-Saône, Bourgogne', detail: 'Lycée Émiland Gauthey — sport-études handball.' },
-  { period: '2003 — 2008', title: 'Université de Bourgogne', place: 'Dijon', detail: 'Sociology & social intervention — Licence.' },
-  { period: '2008 — 2010', title: 'Master’s, then two internships', place: 'Grenoble · Madrid · Quito · New Delhi', detail: 'Master 1 at the Université de Grenoble, Erasmus semester in Madrid — then two six-month internships: Ecuador Experience in Quito, followed by Shanti Travel in New Delhi.' },
-  { period: '2010 — 2011', title: 'Shanti Travel', place: 'New Delhi & Ladakh, India', detail: 'Logistics Manager — ground logistics in the Himalayas. Where they nicknamed me “Camiji”.' },
-  { period: '2012 — 2014', title: 'Marco Vasco', place: 'Paris', detail: 'Travel designer — tailor-made trips to China, Indonesia and Mongolia.' },
-  { period: '2015 — 2016', title: 'Webforce3', place: 'Nanterre', detail: 'Web developer training — the professional reconversion that changed everything.' },
-  { period: '2016 — 2023', title: 'ASSERCAR', place: 'Paris / Île-de-France', detail: 'Web developer, then Project Manager — business applications, PHP/SQL depth, from unversioned code to structured production.' },
-  { period: '2023 — Present', title: 'Cegos', place: 'Paris / Île-de-France', detail: `Full-stack developer → ${profile.role} — enterprise platforms at scale, RAG in production, Search page redesign, AI strategy at the IT directorate since Dec 2026.` },
-];
+const timeline = aboutData.timeline;
 ---
 
 <Layout
@@ -134,9 +126,9 @@ const timeline = [
           <h2 class="text-2xl font-heading font-bold text-maintext">The winding path</h2>
           <p class="text-subtext font-body text-base md:text-lg leading-relaxed mt-3">
             I grew up in Givry and Chalon-sur-Saône, in Burgundy. Humanities baccalauréat, then
-            sociology at the Université de Bourgogne in Dijon — followed by a Master 1 at Grenoble,
-            an Erasmus semester in Madrid, and two six-month internships: Ecuador Experience in
-            Quito, then Shanti Travel in New Delhi.
+            sociology at the Université de Bourgogne in Dijon — followed by a Master 1 at Grenoble
+            and an internship of at least four months at Ecuador Experience in Quito, then a
+            Master 2 in Madrid (Erasmus) with a six-month internship at Shanti Travel in New Delhi.
           </p>
           <p class="text-subtext font-body text-base md:text-lg leading-relaxed mt-4">
             Then the travel industry swallowed me whole: ground logistics in Delhi and the Ladakh
