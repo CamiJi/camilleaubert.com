@@ -1,18 +1,29 @@
 [
   {
-    "company": "Cegos Group",
+    "company": "Cegos Group — IT Directorate",
     "role": "Principal AI Architect",
-    "period": "Feb 2023 — Present",
-    "type": "Full time job",
-    "description": "Full-stack developer since Feb 2023 on the corporate multi-tenant platform ecosystem, now moving into an AI strategy & architecture role at the IT directorate (announced December 2026, progressive transition): use-case roadmapping, Copilot governance, and the first enterprise agents.",
+    "period": "2027 — Present",
+    "type": "New role · announced Dec 2026",
+    "description": "AI strategy & architecture for the group: roadmapping use cases, governing Copilot adoption, and shipping the first enterprise agents — building on the RAG platform already in production.",
     "highlights": [
-      "Designed and shipped an enterprise RAG platform that safely exposes internal knowledge to LLM layers — built to replace the legacy enterprise search engine, in production since late summer 2026",
-      "Delivering the new multi-country Search page on that engine: facet filters, AI assistance panel, country variants across 13 sites / 7 countries",
-      "Leading the modernization of the multi-tenant ecosystem on AWS and Docker",
-      "Built the team's AI-assisted engineering workflow: ticket-driven multi-repo orchestration, AI agent procedures, structured code review",
-      "Driving tech-stack evolution across Laravel, React, WordPress"
+      "Setting the AI roadmap: identifying and qualifying business use cases, then prioritising the first agents to industrialise",
+      "Governing Microsoft Copilot / AI Workplace adoption with the Champions IA community",
+      "Rolling out the redesigned multi-country Search page on the production RAG engine (13 sites, 7 countries)"
     ],
-    "skills": ["AI Strategy", "RAG", "MCP", "LLM Integration", "Laravel", "React", "AWS", "Docker", "CI/CD"]
+    "skills": ["AI Strategy", "RAG", "MCP", "LLM Integration", "Copilot Governance", "Agent Workflows"]
+  },
+  {
+    "company": "Cegos Group",
+    "role": "Full-Stack Lead Developer",
+    "period": "Feb 2023 — 2026",
+    "type": "Full time job",
+    "description": "Lead developer on the corporate multi-tenant platform ecosystem — 13 sites across 7 countries, with strong performance and conversion requirements.",
+    "highlights": [
+      "Modernised the multi-tenant ecosystem on AWS and Docker (Laravel, React, WordPress)",
+      "Drove tech-stack evolution and delivery standards across the web team",
+      "Built the team's AI-assisted engineering workflow: ticket-driven multi-repo orchestration, AI agent procedures, structured code review"
+    ],
+    "skills": ["PHP", "Laravel", "React", "WordPress", "AWS", "Docker", "CI/CD"]
   },
   {
     "company": "ASSERCAR",
